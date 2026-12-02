@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T19:47:11+00:00",
+ "updated_at": "2026-12-02T08:15:12+00:00",
  "draws": [
   {
    "id": "1980-09-02-eve",
@@ -336693,6 +336693,20 @@
    "reconciled": true
   },
   {
+   "id": "2026-11-30-mid",
+   "date": "2026-11-30",
+   "period": "mid",
+   "digits": [
+    9,
+    1,
+    3
+   ],
+   "source": "socrata",
+   "draw_number": null,
+   "fetched_at": "2026-12-02T08:15:12+00:00",
+   "reconciled": true
+  },
+  {
    "id": "2026-11-30-eve",
    "date": "2026-11-30",
    "period": "eve",
@@ -336703,7 +336717,8 @@
    ],
    "source": "nyl_api",
    "draw_number": 23497,
-   "fetched_at": "2026-12-01T08:39:16+00:00"
+   "fetched_at": "2026-12-01T08:39:16+00:00",
+   "reconciled": true
   },
   {
    "id": "2026-12-01-mid",

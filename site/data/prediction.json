@@ -1,6 +1,6 @@
 {
  "draw_id": "2026-12-01-eve",
- "generated_at": "2026-12-01T19:42:40Z",
+ "generated_at": "2026-12-02T08:15:11Z",
  "picks": [
   [
    1,
@@ -13,19 +13,19 @@
    9
   ],
   [
-   9,
-   8,
-   3
-  ],
-  [
    4,
    8,
    9
   ],
   [
    6,
-   3,
+   4,
    9
+  ],
+  [
+   1,
+   8,
+   0
   ]
  ],
  "top_pick": [
@@ -48,7 +48,7 @@
   "top_tactics_for_top_pick": [
    "due_digits",
    "pair_due",
-   "rundown_pi"
+   "follower_pair"
   ]
  }
 }
