@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T10:41:05Z",
+ "updated_at": "2026-12-06T18:52:20Z",
  "scoreboard": {
   "live": {
    "n_draws": 278,
@@ -66,6 +66,17 @@
    },
    {
     "member": "Andrew1209",
+    "plays": 4,
+    "stake": 2.0,
+    "won": 0.0,
+    "hits": [],
+    "pair_plays": 0,
+    "net": -2.0,
+    "roi": -1.0,
+    "skill": 0.98
+   },
+   {
+    "member": "LuckyDrew",
     "plays": 4,
     "stake": 2.0,
     "won": 0.0,
@@ -143,10 +154,10 @@
    }
   ],
   "total": {
-   "stake": 173.0,
+   "stake": 175.0,
    "won": 25.0,
-   "net": -148.0,
-   "roi": -0.8555
+   "net": -150.0,
+   "roi": -0.8571
   },
   "random_ev_roi": -0.52,
   "note": "Every posted pick graded $0.50 box; front/back pair calls $0.50. Attributed to draws within 48h after posting."
