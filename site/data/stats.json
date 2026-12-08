@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T11:53:15Z",
+ "updated_at": "2026-12-08T00:02:54Z",
  "scoreboard": {
   "live": {
    "n_draws": 280,
@@ -38,8 +38,8 @@
   "members": [
    {
     "member": "Gameover44",
-    "plays": 0,
-    "stake": 19.0,
+    "plays": 5,
+    "stake": 21.5,
     "won": 25.0,
     "hits": [
      {
@@ -49,9 +49,9 @@
      }
     ],
     "pair_plays": 38,
-    "net": 6.0,
-    "roi": 0.3158,
-    "skill": 1.278
+    "net": 3.5,
+    "roi": 0.1628,
+    "skill": 1.252
    },
    {
     "member": "Ranett",
@@ -160,10 +160,10 @@
    }
   ],
   "total": {
-   "stake": 201.0,
+   "stake": 203.5,
    "won": 105.0,
-   "net": -96.0,
-   "roi": -0.4776
+   "net": -98.5,
+   "roi": -0.484
   },
   "random_ev_roi": -0.52,
   "note": "Every posted pick graded $0.50 box; front/back pair calls $0.50. Attributed to draws within 48h after posting."
