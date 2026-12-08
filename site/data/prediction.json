@@ -1,6 +1,6 @@
 {
  "draw_id": "2026-12-08-mid",
- "generated_at": "2026-12-08T06:12:07Z",
+ "generated_at": "2026-12-08T22:04:40Z",
  "picks": [
   [
    4,
@@ -13,9 +13,9 @@
    3
   ],
   [
-   8,
-   4,
-   0
+   0,
+   9,
+   1
   ],
   [
    2,
@@ -23,9 +23,9 @@
    1
   ],
   [
-   0,
-   9,
-   2
+   5,
+   8,
+   3
   ]
  ],
  "top_pick": [
@@ -47,8 +47,8 @@
  "explain": {
   "top_tactics_for_top_pick": [
    "vtrac_due",
-   "follower_pair",
-   "due_digits"
+   "due_digits",
+   "follower_pair"
   ]
  }
 }
