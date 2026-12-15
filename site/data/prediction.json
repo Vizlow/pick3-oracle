@@ -1,11 +1,11 @@
 {
  "draw_id": "2026-12-14-eve",
- "generated_at": "2026-12-14T19:55:10Z",
+ "generated_at": "2026-12-15T07:57:33Z",
  "picks": [
   [
    4,
-   3,
-   5
+   8,
+   1
   ],
   [
    2,
@@ -14,24 +14,24 @@
   ],
   [
    4,
-   8,
-   1
+   5,
+   6
   ],
   [
-   0,
+   4,
    3,
-   8
+   5
   ],
   [
-   1,
+   4,
    3,
    8
   ]
  ],
  "top_pick": [
   4,
-  3,
-  5
+  8,
+  1
  ],
  "pairs": {
   "front": [
@@ -48,7 +48,7 @@
   "top_tactics_for_top_pick": [
    "vtrac_due",
    "due_digits",
-   "pair_due"
+   "rundown_pi"
   ]
  }
 }
