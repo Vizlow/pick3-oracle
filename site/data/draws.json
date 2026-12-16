@@ -1,19 +1,6 @@
 {
- "updated_at": "2026-12-16T04:51:39Z",
+ "updated_at": "2026-12-16T08:45:35Z",
  "draws": [
-  {
-   "id": "2026-05-29-eve",
-   "date": "2026-05-29",
-   "period": "eve",
-   "digits": [
-    9,
-    4,
-    0
-   ],
-   "source": "socrata",
-   "draw_number": null,
-   "fetched_at": "2026-07-17T05:42:20+00:00"
-  },
   {
    "id": "2026-05-30-mid",
    "date": "2026-05-30",
@@ -5520,6 +5507,19 @@
    "source": "nyl_api",
    "draw_number": 23526,
    "fetched_at": "2026-12-15T21:58:01+00:00"
+  },
+  {
+   "id": "2026-12-15-eve",
+   "date": "2026-12-15",
+   "period": "eve",
+   "digits": [
+    9,
+    1,
+    7
+   ],
+   "source": "nyl_api",
+   "draw_number": 23527,
+   "fetched_at": "2026-12-16T08:45:35+00:00"
   }
  ]
 }
