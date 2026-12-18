@@ -1,42 +1,42 @@
 {
- "draw_id": "2026-12-17-eve",
- "generated_at": "2026-12-17T22:22:43Z",
+ "draw_id": "2026-12-18-mid",
+ "generated_at": "2026-12-18T08:36:52Z",
  "picks": [
   [
+   5,
    3,
-   8,
-   6
+   2
   ],
   [
-   4,
+   1,
    8,
-   1
+   9
   ],
   [
-   4,
+   7,
    8,
-   6
+   3
   ],
   [
-   6,
-   3,
+   5,
+   8,
    4
   ],
   [
-   4,
+   7,
    8,
-   9
+   0
   ]
  ],
  "top_pick": [
+  5,
   3,
-  8,
-  6
+  2
  ],
  "pairs": {
   "front": [
-   5,
-   5
+   2,
+   8
   ],
   "back": [
    3,
@@ -48,7 +48,7 @@
   "top_tactics_for_top_pick": [
    "vtrac_due",
    "due_digits",
-   "mirror_cloud"
+   "rundown_317"
   ]
  }
 }
