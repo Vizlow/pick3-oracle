@@ -50285,6 +50285,180 @@
     }
    },
    "corrected": false
+  },
+  {
+   "draw_id": "2026-12-18-eve",
+   "mode": "live",
+   "lock": {
+    "sha": "e9036accc1b2d9aaa641bb8a4fcdeee2b6825412",
+    "committed_at": "2026-12-18T22:18:19Z",
+    "hours_before_draw": 5.2
+   },
+   "result": [
+    5,
+    1,
+    9
+   ],
+   "prediction": {
+    "draw_id": "2026-12-18-eve",
+    "generated_at": "2026-12-18T22:18:17Z",
+    "picks": [
+     [
+      7,
+      8,
+      3
+     ],
+     [
+      0,
+      8,
+      3
+     ],
+     [
+      5,
+      8,
+      3
+     ],
+     [
+      7,
+      6,
+      2
+     ],
+     [
+      4,
+      8,
+      5
+     ]
+    ],
+    "top_pick": [
+     7,
+     8,
+     3
+    ],
+    "pairs": {
+     "front": [
+      1,
+      7
+     ],
+     "back": [
+      3,
+      4
+     ]
+    },
+    "engine_version": "1.0.0",
+    "explain": {
+     "top_tactics_for_top_pick": [
+      "vtrac_due",
+      "due_digits",
+      "rundown_317"
+     ]
+    }
+   },
+   "grade": {
+    "straight_hit": false,
+    "box_hit": {
+     "pick_index": null,
+     "type": null
+    },
+    "top_pick": {
+     "straight": false,
+     "box": false,
+     "one_off": false
+    },
+    "pair_hits": {
+     "front": false,
+     "split": false,
+     "back": false
+    },
+    "any_pick_pairs": {
+     "front": 0,
+     "split": 0,
+     "back": 0
+    }
+   },
+   "pnl": {
+    "all_straight": {
+     "stake": 2.5,
+     "won": 0.0
+    },
+    "all_box": {
+     "stake": 2.5,
+     "won": 0.0
+    },
+    "sb_top": {
+     "stake": 2.5,
+     "won": 0.0
+    },
+    "pairs_mix": {
+     "stake": 2.5,
+     "won": 0.0
+    }
+   },
+   "baseline": {
+    "seed": "577db1e198de3abb",
+    "random_picks": [
+     [
+      4,
+      2,
+      9
+     ],
+     [
+      8,
+      5,
+      5
+     ],
+     [
+      8,
+      8,
+      5
+     ],
+     [
+      3,
+      5,
+      3
+     ],
+     [
+      0,
+      0,
+      8
+     ]
+    ],
+    "random_pairs": {
+     "front": [
+      3,
+      9
+     ],
+     "back": [
+      9,
+      4
+     ]
+    },
+    "grade": {
+     "straight_hit": false,
+     "box_hit": {
+      "pick_index": null,
+      "type": null
+     }
+    },
+    "pnl": {
+     "all_straight": {
+      "stake": 2.5,
+      "won": 0.0
+     },
+     "all_box": {
+      "stake": 2.5,
+      "won": 0.0
+     },
+     "sb_top": {
+      "stake": 2.5,
+      "won": 0.0
+     },
+     "pairs_mix": {
+      "stake": 2.5,
+      "won": 0.0
+     }
+    }
+   },
+   "corrected": false
   }
  ]
 }
