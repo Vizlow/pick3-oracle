@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T08:58:12Z",
+ "updated_at": "2026-12-23T17:34:34Z",
  "draws": [
   {
    "id": "2026-06-06-mid",
@@ -5520,7 +5520,8 @@
    ],
    "source": "nyl_api",
    "draw_number": 23540,
-   "fetched_at": "2026-12-22T23:27:18+00:00"
+   "fetched_at": "2026-12-22T23:27:18+00:00",
+   "reconciled": true
   },
   {
    "id": "2026-12-22-eve",
@@ -5533,7 +5534,8 @@
    ],
    "source": "nyl_api",
    "draw_number": 23541,
-   "fetched_at": "2026-12-23T08:58:12+00:00"
+   "fetched_at": "2026-12-23T08:58:12+00:00",
+   "reconciled": true
   }
  ]
 }
