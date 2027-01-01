@@ -1,36 +1,36 @@
 {
- "draw_id": "2027-01-01-mid",
- "generated_at": "2027-01-01T10:00:38Z",
+ "draw_id": "2027-01-01-eve",
+ "generated_at": "2027-01-01T23:58:00Z",
  "picks": [
   [
-   6,
-   8,
+   2,
+   4,
    7
   ],
   [
-   2,
-   8,
-   1
-  ],
-  [
-   2,
-   8,
-   7
+   5,
+   9,
+   4
   ],
   [
    3,
+   9,
+   8
+  ],
+  [
+   6,
+   4,
+   7
+  ],
+  [
+   0,
    1,
    2
-  ],
-  [
-   2,
-   3,
-   6
   ]
  ],
  "top_pick": [
-  6,
-  8,
+  2,
+  4,
   7
  ],
  "pairs": {
@@ -39,16 +39,16 @@
    7
   ],
   "back": [
-   7,
-   0
+   3,
+   4
   ]
  },
  "engine_version": "1.0.0",
  "explain": {
   "top_tactics_for_top_pick": [
-   "hot_digits",
-   "ttt_plus1",
-   "vtrac_due"
+   "datesum_key",
+   "vtrac_due",
+   "hot_digits"
   ]
  }
 }
